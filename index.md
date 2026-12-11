@@ -5,11 +5,13 @@ Last updated: November 22, 2026
 Palette Snap is a tool that extracts and organizes colors from photos you
 choose. This policy explains what data is processed and why. We keep your
 photos private and never upload them.
-
 1. Information we collect
 Photos you select. When you pick a photo (from your gallery or the camera),
 it is analyzed on your device to extract colors. The image is loaded into
-memory and then discarded. It is never uploaded to our servers.
+memory and then discarded. A photo taken with the camera is first saved to the
+app's private storage, then deleted as soon as its colors are read (if reading
+fails, the copy is kept so you can try again, and removed within a day). Photos
+are never uploaded to our servers.
 Live camera. If you use the live color picker, the camera preview is
 analyzed on your device, frame by frame, to show the color under the target.
 Frames are never saved or uploaded. If you tap "Use frame", that one frame is
@@ -60,7 +62,8 @@ The app is designed for a general audience and does not knowingly collect
 personal information from children. If you believe a child has provided data,
 contact us and we will address it.
 7. Data retention
-Photos and camera frames are processed in memory and not retained. Saved
+Photos and camera frames are not kept: they are processed in memory, and a
+camera photo's temporary copy is deleted once its colors are read. Saved
 palettes remain on your device until you delete them, clear the app's data, or
 uninstall the app. Advertising data is retained according to Google's policies.
 8. Data security
