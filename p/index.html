@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Shared palette · Palette Snap</title>
+  <meta name="description" content="A color palette shared from Palette Snap.">
+  <meta property="og:title" content="A color palette from Palette Snap">
+  <meta property="og:description" content="Open it in Palette Snap, or see its colors in your browser.">
+  <link rel="stylesheet" href="palette.css">
+</head>
+<body>
+  <main>
+    <p class="brand">Palette Snap</p>
+
+    <section id="palette" aria-labelledby="name">
+      <h1 id="name">Shared palette</h1>
+      <ul id="swatches" class="swatches"></ul>
+    </section>
+
+    <section id="invalid" hidden>
+      <h1>This palette link isn't valid</h1>
+      <p>It may have been cut off when it was copied. Ask for the link again.</p>
+    </section>
+
+    <div id="actions" class="actions">
+      <a id="open" class="button primary" hidden>Open in Palette Snap</a>
+      <button id="copy" class="button" type="button">Copy HEX codes</button>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </div>
+
+    <p class="get">
+      Make palettes from your photos:
+      <a id="play" href="https://play.google.com/store/apps/details?id=com.medchr.palettesnap" rel="noopener">Get Palette Snap on Google Play</a>
+    </p>
+    <p class="privacy">The palette is in the link itself and is never sent to this website.</p>
+  </main>
+  <script src="palette.js"></script>
+</body>
+</html>
